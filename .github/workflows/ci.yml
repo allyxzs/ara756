@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara756
+          go vet ./...
+          go test ./... -count=1
+          ./bin/ara756 demo
+          ./bin/ara756 catalogo exemplo/catalogo.json
+          ./bin/ara756 montar GET '/produtos/{id}' id=7
+          ./bin/ara756 validar GET '/produtos/{id}' exemplo/resposta.json || test $? -eq 2
+          ./bin/ara756 grafico /tmp/ara756-grafico.svg
+          diff assets/grafico.svg /tmp/ara756-grafico.svg
