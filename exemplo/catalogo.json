@@ -1,0 +1,32 @@
+{
+  "nome": "loja-exemplo",
+  "base": "http://127.0.0.1:9000",
+  "endpoints": [
+    {"metodo": "GET", "caminho": "/produtos", "descricao": "Lista produtos, com filtro por categoria",
+     "parametros": [
+       {"nome": "categoria", "local": "query", "tipo": "texto", "obrigatorio": false, "descricao": "ex.: moveis"},
+       {"nome": "limite", "local": "query", "tipo": "inteiro", "obrigatorio": false, "descricao": "máximo por página"}],
+     "schema": {"total": "inteiro", "itens": "lista"}},
+    {"metodo": "GET", "caminho": "/produtos/{id}", "descricao": "Detalhe de um produto",
+     "parametros": [
+       {"nome": "id", "local": "path", "tipo": "inteiro", "obrigatorio": true, "descricao": "id do produto"}],
+     "schema": {"id": "inteiro", "nome": "texto", "preco": "numero", "estoque": "inteiro", "promocao": "booleano?"}},
+    {"metodo": "POST", "caminho": "/pedidos", "descricao": "Cria um pedido",
+     "parametros": [],
+     "corpo_exemplo": "{\"cliente\": 3, \"itens\": [7]}",
+     "schema": {"id": "inteiro", "total": "numero", "status": "texto"}},
+    {"metodo": "GET", "caminho": "/clientes/{id}", "descricao": "Dados de um cliente",
+     "parametros": [
+       {"nome": "id", "local": "path", "tipo": "inteiro", "obrigatorio": true, "descricao": "id do cliente"}],
+     "schema": {"id": "inteiro", "nome": "texto", "cidade": "texto"}},
+    {"metodo": "DELETE", "caminho": "/carrinho/{id}", "descricao": "Esvazia um carrinho",
+     "parametros": [
+       {"nome": "id", "local": "path", "tipo": "inteiro", "obrigatorio": true, "descricao": "id do carrinho"}],
+     "schema": {}},
+    {"metodo": "GET", "caminho": "/relatorios/vendas", "descricao": "Resumo de vendas do período",
+     "parametros": [
+       {"nome": "de", "local": "query", "tipo": "texto", "obrigatorio": true, "descricao": "data inicial AAAA-MM-DD"},
+       {"nome": "ate", "local": "query", "tipo": "texto", "obrigatorio": true, "descricao": "data final AAAA-MM-DD"}],
+     "schema": {"total": "numero", "pedidos": "inteiro"}}
+  ]
+}
