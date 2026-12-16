@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#e8d5a8"/>
+<rect x="18" y="18" width="784" height="424" rx="10" fill="#f2e2ba" stroke="#a97c3f" stroke-width="3"/>
+<rect x="30" y="30" width="760" height="400" rx="8" fill="none" stroke="#c4a05e" stroke-dasharray="6 5"/>
+<text x="410" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="27" fill="#5d3d17">ARA 756 · Explorador de APIs</text>
+<text x="410" y="98" text-anchor="middle" font-family="monospace" font-size="14" fill="#8a5a24">mapa de loja-exemplo · 6 endpoints · X marca o endpoint</text>
+<path d="M90 320 C 140 250, 110 210, 140 190 S 240 140, 280 150 S 390 215, 420 205 S 520 140, 545 150 S 650 180, 665 200 S 640 280, 610 300" fill="none" stroke="#8f1d14" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+<ellipse cx="140" cy="206" rx="62" ry="30" fill="#d9bd7f" stroke="#a97c3f" stroke-width="2"/>
+<path d="M106 198 q6 -26 20 -30 M106 198 q-4 -24 -18 -28" stroke="#3d5a45" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M156 176 l16 16 M172 176 l-16 16" stroke="#8f1d14" stroke-width="5" stroke-linecap="round"/>
+<text x="140" y="234" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold" fill="#33566e">GET /produtos</text>
+<ellipse cx="280" cy="166" rx="62" ry="30" fill="#d9bd7f" stroke="#a97c3f" stroke-width="2"/>
+<path d="M246 158 q6 -26 20 -30 M246 158 q-4 -24 -18 -28" stroke="#3d5a45" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M296 136 l16 16 M312 136 l-16 16" stroke="#8f1d14" stroke-width="5" stroke-linecap="round"/>
+<text x="280" y="194" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold" fill="#33566e">GET /produtos/{id}</text>
+<ellipse cx="420" cy="221" rx="62" ry="30" fill="#d9bd7f" stroke="#a97c3f" stroke-width="2"/>
+<path d="M386 213 q6 -26 20 -30 M386 213 q-4 -24 -18 -28" stroke="#3d5a45" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M436 191 l16 16 M452 191 l-16 16" stroke="#8f1d14" stroke-width="5" stroke-linecap="round"/>
+<text x="420" y="249" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold" fill="#3d5a45">POST /pedidos</text>
+<ellipse cx="545" cy="166" rx="62" ry="30" fill="#d9bd7f" stroke="#a97c3f" stroke-width="2"/>
+<path d="M511 158 q6 -26 20 -30 M511 158 q-4 -24 -18 -28" stroke="#3d5a45" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M561 136 l16 16 M577 136 l-16 16" stroke="#8f1d14" stroke-width="5" stroke-linecap="round"/>
+<text x="545" y="194" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold" fill="#33566e">GET /clientes/{id}</text>
+<ellipse cx="665" cy="216" rx="62" ry="30" fill="#d9bd7f" stroke="#a97c3f" stroke-width="2"/>
+<path d="M631 208 q6 -26 20 -30 M631 208 q-4 -24 -18 -28" stroke="#3d5a45" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M681 186 l16 16 M697 186 l-16 16" stroke="#8f1d14" stroke-width="5" stroke-linecap="round"/>
+<text x="665" y="244" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold" fill="#8f1d14">DELETE /carrinho/{id}</text>
+<ellipse cx="610" cy="316" rx="62" ry="30" fill="#d9bd7f" stroke="#a97c3f" stroke-width="2"/>
+<path d="M576 308 q6 -26 20 -30 M576 308 q-4 -24 -18 -28" stroke="#3d5a45" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M626 286 l16 16 M642 286 l-16 16" stroke="#8f1d14" stroke-width="5" stroke-linecap="round"/>
+<text x="610" y="344" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold" fill="#33566e">GET /relatorios/vendas</text>
+<g stroke="#5d3d17" stroke-width="3" fill="#f7efda"><path d="M62 330 h56 l-10 16 h-36 z" fill="#8a5a24"/><line x1="90" y1="330" x2="90" y2="292"/><path d="M90 294 l26 30 h-26 z"/><path d="M90 300 l-20 24 h20 z"/></g>
+<g transform="translate(120,128)"><circle r="34" fill="none" stroke="#8a5a24" stroke-width="2"/><path d="M0 -32 L7 0 L0 32 L-7 0 Z" fill="#8f1d14"/><path d="M-32 0 L0 7 L32 0 L0 -7 Z" fill="#33566e"/><text y="-40" text-anchor="middle" font-family="Georgia,serif" font-size="16" fill="#5d3d17">N</text></g>
+<text x="90" y="392" font-family="monospace" font-size="13" fill="#5d3d17">diário: 8 chamadas · 75,0% de sucesso · média 69,1 ms</text>
+<rect x="90" y="402" width="144" height="16" fill="#3d5a45"/>
+<text x="95" y="414" font-family="monospace" font-size="11" fill="#f2e2ba">200×4</text>
+<rect x="244" y="402" width="36" height="16" fill="#3d5a45"/>
+<text x="249" y="414" font-family="monospace" font-size="11" fill="#f2e2ba">201×1</text>
+<rect x="290" y="402" width="36" height="16" fill="#3d5a45"/>
+<text x="295" y="414" font-family="monospace" font-size="11" fill="#f2e2ba">204×1</text>
+<rect x="336" y="402" width="36" height="16" fill="#8f1d14"/>
+<text x="341" y="414" font-family="monospace" font-size="11" fill="#f2e2ba">404×1</text>
+<rect x="382" y="402" width="36" height="16" fill="#8f1d14"/>
+<text x="387" y="414" font-family="monospace" font-size="11" fill="#f2e2ba">500×1</text>
+</svg>
